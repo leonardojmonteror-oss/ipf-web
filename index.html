@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPF — Ingeniería de procesos dentro de Excel</title>
+  <meta name="description" content="IPF es un complemento de Microsoft Excel para ingeniería de procesos en producción y facilidades de superficie: métodos publicados, verificados y documentados en una memoria de cálculo.">
+  <link rel="icon" type="image/png" href="recursos/favicon.png">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="alternate" hreflang="en" href="en/index.html">
+</head>
+<body>
+
+<header class="barra">
+  <div class="contenedor barra-interior">
+    <a href="#inicio" class="marca"><img src="recursos/ipf-logo.svg" alt="IPF" width="150" height="91"></a>
+    <nav aria-label="Secciones">
+      <a href="#que-es">Qué es</a>
+      <a href="#sistemas">Sistemas</a>
+      <a href="#confiabilidad">Confiabilidad</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#contacto" class="boton boton-chico">Solicitar evaluación</a>
+      <span class="idioma"><strong aria-current="page">ES</strong> | <a href="en/index.html" hreflang="en" lang="en">EN</a></span>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <section class="portada">
+    <div class="contenedor portada-interior">
+      <div class="portada-texto">
+        <p class="antetitulo">Producción y facilidades de superficie</p>
+        <h1>Ingeniería de procesos dentro de Excel</h1>
+        <p class="entrada">IPF es un complemento de Microsoft Excel que calcula con métodos publicados (GPSA, API, ISO, AGA, SPE), verifica cada motor contra los ejemplos resueltos de su fuente y documenta cada cálculo en una memoria lista para revisar.</p>
+        <div class="acciones">
+          <a href="#contacto" class="boton">Solicitar evaluación de 30 días</a>
+          <a href="#sistemas" class="boton boton-claro">Ver los sistemas</a>
+        </div>
+      </div>
+      <figure class="panel-muestra" aria-label="Ejemplo de resultado en el panel de IPF">
+        <div class="panel-titulo">Separador trifásico — Verificar equipo</div>
+        <table>
+          <thead><tr><th>Propiedad</th><th>Valor</th><th>Unidad</th></tr></thead>
+          <tbody>
+            <tr><td>Diámetro × largo</td><td>60 × 15</td><td>in × ft</td></tr>
+            <tr><td>Gas</td><td>15</td><td>MMscf/d</td></tr>
+            <tr><td>Uso del área de gas</td><td>24.6</td><td>%</td></tr>
+            <tr><td>Capacidad máxima de gas</td><td>60.9</td><td>MMscf/d</td></tr>
+            <tr><td>Cumple</td><td class="si">Sí</td><td></td></tr>
+          </tbody>
+        </table>
+        <figcaption>Ejercicio de validación 71, revisado en Excel.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="que-es" class="seccion">
+    <div class="contenedor">
+      <h2>Lo que vemos en los proyectos</h2>
+      <div class="rejilla cuatro">
+        <div class="tarjeta"><span class="numero">1</span><p>Cada ingeniero con su propia hoja: fórmulas difíciles de revisar y de heredar.</p></div>
+        <div class="tarjeta"><span class="numero">2</span><p>Conversiones a mano entre sistema inglés y SI, una fuente frecuente de errores.</p></div>
+        <div class="tarjeta"><span class="numero">3</span><p>Correlaciones copiadas sin referencia, rango de validez ni supuestos declarados.</p></div>
+        <div class="tarjeta"><span class="numero">4</span><p>Documentar un cálculo toma más tiempo que hacerlo, y se desactualiza.</p></div>
+      </div>
+
+      <h2 class="separado">IPF: un panel de ingeniería dentro de Excel</h2>
+      <div class="rejilla tres">
+        <div class="pilar">
+          <h3>Métodos publicados</h3>
+          <p>GPSA, API, ISO, AGA, SPE y Perry, con su rango de validez. Fuera de rango, IPF avisa o no calcula; nunca extrapola en silencio.</p>
+        </div>
+        <div class="pilar">
+          <h3>Memoria de cálculo</h3>
+          <p>Datos con su origen, método con ecuaciones, supuestos, resultados, gráficos y esquemas, y la huella SHA-256 de las entradas. Se envía a una hoja nueva lista para PDF.</p>
+        </div>
+        <div class="pilar">
+          <h3>Dentro de Excel</h3>
+          <p>Sistema inglés, Sistema Internacional (SI) o mixto, con la unidad de cada dato a elección del ingeniero; panel en español o en inglés. Las tablas se pegan directamente desde Excel y los resultados se convierten de unidad sin volver a calcular.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sistemas" class="seccion seccion-tenue">
+    <div class="contenedor">
+      <h2>Sistemas que cubre</h2>
+      <p class="entrada-seccion">Módulos con cálculo, organizados como en el panel.</p>
+      <div class="rejilla tres">
+        <div class="sistema">
+          <h3>Propiedades de fluidos y PVT</h3>
+          <p>Gas natural por gravedad o por composición (Z, densidad, viscosidad, k), petróleo crudo y aceite negro, agua.</p>
+        </div>
+        <div class="sistema">
+          <h3>Hidráulica de tuberías</h3>
+          <p>Gas (diámetro mínimo, capacidad, varios tramos), crudo monofásico y bifásico (Beggs y Brill, con gas disuelto).</p>
+        </div>
+        <div class="sistema">
+          <h3>Medición de fluidos</h3>
+          <p>Placa de orificio (ISO 5167), medidores ultrasónicos y de turbina (AGA 9 y AGA 7), corrección de volumen de crudo (API MPMS 11.1).</p>
+        </div>
+        <div class="sistema">
+          <h3>Aseguramiento de flujo</h3>
+          <p>Hidratos (inhibición con metanol y glicoles) e incrustaciones (Oddo-Tomson).</p>
+        </div>
+        <div class="sistema">
+          <h3>Separación</h3>
+          <p>Separadores bifásicos y trifásicos, scrubbers, GLCC y desarenadores; diseño o verificación de un equipo existente, con esquema y curva contra presión.</p>
+        </div>
+        <div class="sistema">
+          <h3>Tratamiento de fluidos</h3>
+          <p>Deshidratación de gas con TEG y tratadores de crudo (horizontal, vertical, tanque de lavado, electrostático).</p>
+        </div>
+        <div class="sistema">
+          <h3>Bombeo</h3>
+          <p>Bombas centrífugas (curva, punto de operación, arreglos en serie y paralelo) y de desplazamiento positivo.</p>
+        </div>
+        <div class="sistema">
+          <h3>Compresión</h3>
+          <p>Compresores centrífugos (con mapa del fabricante), reciprocantes y de tornillo.</p>
+        </div>
+        <div class="sistema sistema-proximo">
+          <h3>Próximamente</h3>
+          <p>Alivio y flare (válvulas de alivio, flare elevado, KO drum), tratamiento de agua producida y almacenamiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="confiabilidad" class="seccion">
+    <div class="contenedor">
+      <h2>Confiabilidad verificable</h2>
+      <div class="cifras">
+        <div><span class="cifra">90+</span><span class="cifra-texto">ejercicios de validación revisados en Excel</span></div>
+        <div><span class="cifra">10 000+</span><span class="cifra-texto">pruebas automáticas en cada versión</span></div>
+        <div><span class="cifra">100 %</span><span class="cifra-texto">de los métodos con fuente publicada</span></div>
+      </div>
+      <h3 class="subtitulo">Casos de referencia reproducidos</h3>
+      <ul class="lista-casos">
+        <li>GPSA: inhibición de hidratos (Ej. 20-10), bombas (Ej. 12-1), relación de calores específicos (Fig. 13-7).</li>
+        <li>AGA 9 Anexo A (calibración), ISO 5167 Anexo A (placa de orificio), API MPMS 11.1 (ejemplos de la norma).</li>
+        <li>SPE y literatura técnica: Oddo-Tomson (incrustaciones), Plitt (hidrociclones), Gomez et al. (GLCC), Beggs y Brill (flujo bifásico).</li>
+      </ul>
+      <p class="nota">Cada motor de cálculo se verifica contra los ejemplos resueltos de su fuente antes de entrar al complemento.</p>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="seccion seccion-tenue">
+    <div class="contenedor">
+      <h2>Cómo funciona</h2>
+      <ol class="pasos">
+        <li><strong>Se instala en Excel.</strong> Un archivo de complemento y la guía de instalación paso a paso.</li>
+        <li><strong>Se activa con su clave.</strong> Cada usuario recibe una clave personal.</li>
+        <li><strong>Calcula en un servidor seguro.</strong> Los motores de cálculo corren en la nube de IPF; Excel solo muestra los datos y los resultados.</li>
+      </ol>
+      <p class="requisitos">Requisitos: Excel de Microsoft 365 o Excel 2021 o posterior en Windows, con conexión a internet.</p>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion llamado">
+    <div class="contenedor llamado-interior">
+      <div>
+        <h2>Conozca IPF en acción</h2>
+        <ul class="opciones">
+          <li>Solicite una demostración en línea.</li>
+          <li>Haga un piloto con un caso real de su proyecto.</li>
+          <li>Pida una evaluación gratuita de 30 días.</li>
+        </ul>
+      </div>
+      <div class="contacto">
+        <p class="contacto-nombre">MSc. Leonardo J. Montero R.</p>
+        <p><a href="mailto:leonardojmonteror@gmail.com?subject=Evaluaci%C3%B3n%20de%20IPF">leonardojmonteror@gmail.com</a></p>
+        <p><a href="https://wa.me/529931172175">+52 993 117 2175</a> (teléfono y WhatsApp)</p>
+        <a class="boton" href="mailto:leonardojmonteror@gmail.com?subject=Evaluaci%C3%B3n%20de%20IPF">Escribir para solicitar la evaluación</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-interior">
+    <p class="aviso">IPF es una herramienta de apoyo a la ingeniería: el criterio y la firma corresponden al ingeniero responsable.</p>
+    <p class="enlaces">
+      <a href="documentos/IPF_Condiciones_Evaluacion.pdf">Condiciones de evaluación</a> ·
+      <a href="documentos/IPF_Aviso_Privacidad.pdf">Aviso de privacidad</a>
+    </p>
+    <p class="marcas">© 2026 IPF. Microsoft y Excel son marcas de Microsoft Corporation. GPSA, API, ISO, AGA y SPE son marcas de sus respectivos titulares; su mención indica la fuente del método, no afiliación ni respaldo.</p>
+  </div>
+</footer>
+
+</body>
+</html>

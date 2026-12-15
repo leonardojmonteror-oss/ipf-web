@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPF — Process engineering inside Excel</title>
+  <meta name="description" content="IPF is a Microsoft Excel add-in for process engineering in production and surface facilities: published methods, verified and documented in a calculation report.">
+  <link rel="icon" type="image/png" href="../recursos/favicon.png">
+  <link rel="stylesheet" href="../estilo.css">
+  <link rel="alternate" hreflang="es" href="../index.html">
+</head>
+<body>
+
+<header class="barra">
+  <div class="contenedor barra-interior">
+    <a href="#home" class="marca"><img src="../recursos/ipf-logo.svg" alt="IPF" width="150" height="91"></a>
+    <nav aria-label="Sections">
+      <a href="#what">What it is</a>
+      <a href="#systems">Systems</a>
+      <a href="#reliability">Reliability</a>
+      <a href="#how">How it works</a>
+      <a href="#contact" class="boton boton-chico">Request an evaluation</a>
+      <span class="idioma"><a href="../index.html" hreflang="es" lang="es">ES</a> | <strong aria-current="page">EN</strong></span>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <section class="portada">
+    <div class="contenedor portada-interior">
+      <div class="portada-texto">
+        <p class="antetitulo">Production and surface facilities</p>
+        <h1>Process engineering inside Excel</h1>
+        <p class="entrada">IPF is a Microsoft Excel add-in that calculates with published methods (GPSA, API, ISO, AGA, SPE), verifies every engine against the solved examples of its source, and documents every calculation in a report ready for review.</p>
+        <div class="acciones">
+          <a href="#contact" class="boton">Request a 30-day evaluation</a>
+          <a href="#systems" class="boton boton-claro">See the systems</a>
+        </div>
+      </div>
+      <figure class="panel-muestra" aria-label="Example result in the IPF panel">
+        <div class="panel-titulo">Three-phase separator — Check equipment</div>
+        <table>
+          <thead><tr><th>Property</th><th>Value</th><th>Unit</th></tr></thead>
+          <tbody>
+            <tr><td>Diameter × length</td><td>60 × 15</td><td>in × ft</td></tr>
+            <tr><td>Gas</td><td>15</td><td>MMscf/d</td></tr>
+            <tr><td>Gas area use</td><td>24.6</td><td>%</td></tr>
+            <tr><td>Maximum gas capacity</td><td>60.9</td><td>MMscf/d</td></tr>
+            <tr><td>Meets</td><td class="si">Yes</td><td></td></tr>
+          </tbody>
+        </table>
+        <figcaption>Validation exercise 71, reviewed in Excel.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="what" class="seccion">
+    <div class="contenedor">
+      <h2>What we see in projects</h2>
+      <div class="rejilla cuatro">
+        <div class="tarjeta"><span class="numero">1</span><p>Every engineer with their own spreadsheet: formulas that are hard to review and to hand over.</p></div>
+        <div class="tarjeta"><span class="numero">2</span><p>Manual conversions between US customary and SI units, a frequent source of errors.</p></div>
+        <div class="tarjeta"><span class="numero">3</span><p>Correlations copied without reference, validity range or stated assumptions.</p></div>
+        <div class="tarjeta"><span class="numero">4</span><p>Documenting a calculation takes longer than doing it, and it goes out of date.</p></div>
+      </div>
+
+      <h2 class="separado">IPF: an engineering panel inside Excel</h2>
+      <div class="rejilla tres">
+        <div class="pilar">
+          <h3>Published methods</h3>
+          <p>GPSA, API, ISO, AGA, SPE and Perry, with their validity range. Out of range, IPF warns or does not calculate; it never extrapolates silently.</p>
+        </div>
+        <div class="pilar">
+          <h3>Calculation report</h3>
+          <p>Inputs with their origin, method with equations, assumptions, results, charts and sketches, and the SHA-256 fingerprint of the inputs. It is sent to a new worksheet ready for PDF.</p>
+        </div>
+        <div class="pilar">
+          <h3>Inside Excel</h3>
+          <p>US customary, International System (SI) or mixed units, with each input in the unit the engineer chooses; panel in English or Spanish. Tables are pasted straight from Excel and results change units without recalculating.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="systems" class="seccion seccion-tenue">
+    <div class="contenedor">
+      <h2>Systems covered</h2>
+      <p class="entrada-seccion">Modules with calculation, organized as in the panel.</p>
+      <div class="rejilla tres">
+        <div class="sistema">
+          <h3>Fluid properties and PVT</h3>
+          <p>Natural gas from gravity or composition (Z, density, viscosity, k), crude oil and black oil, water.</p>
+        </div>
+        <div class="sistema">
+          <h3>Pipeline hydraulics</h3>
+          <p>Gas (minimum diameter, capacity, several segments), single-phase and two-phase crude (Beggs and Brill, with dissolved gas).</p>
+        </div>
+        <div class="sistema">
+          <h3>Fluid measurement</h3>
+          <p>Orifice plate (ISO 5167), ultrasonic and turbine meters (AGA 9 and AGA 7), crude volume correction (API MPMS 11.1).</p>
+        </div>
+        <div class="sistema">
+          <h3>Flow assurance</h3>
+          <p>Hydrates (inhibition with methanol and glycols) and scale (Oddo-Tomson).</p>
+        </div>
+        <div class="sistema">
+          <h3>Separation</h3>
+          <p>Two-phase and three-phase separators, scrubbers, GLCC and desanders; design or check of existing equipment, with sketch and capacity curve against pressure.</p>
+        </div>
+        <div class="sistema">
+          <h3>Fluid treating</h3>
+          <p>Gas dehydration with TEG and crude oil treaters (horizontal, vertical, wash tank, electrostatic).</p>
+        </div>
+        <div class="sistema">
+          <h3>Pumping</h3>
+          <p>Centrifugal pumps (curve, operating point, series and parallel arrangements) and positive displacement pumps.</p>
+        </div>
+        <div class="sistema">
+          <h3>Compression</h3>
+          <p>Centrifugal compressors (with the manufacturer's map), reciprocating and screw compressors.</p>
+        </div>
+        <div class="sistema sistema-proximo">
+          <h3>Coming soon</h3>
+          <p>Relief and flare (relief valves, elevated flare, KO drum), produced water treating and storage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reliability" class="seccion">
+    <div class="contenedor">
+      <h2>Verifiable reliability</h2>
+      <div class="cifras">
+        <div><span class="cifra">90+</span><span class="cifra-texto">validation exercises reviewed in Excel</span></div>
+        <div><span class="cifra">10,000+</span><span class="cifra-texto">automated tests in every version</span></div>
+        <div><span class="cifra">100 %</span><span class="cifra-texto">of the methods with a published source</span></div>
+      </div>
+      <h3 class="subtitulo">Reference cases reproduced</h3>
+      <ul class="lista-casos">
+        <li>GPSA: hydrate inhibition (Ex. 20-10), pumps (Ex. 12-1), specific heat ratio (Fig. 13-7).</li>
+        <li>AGA 9 Annex A (calibration), ISO 5167 Annex A (orifice plate), API MPMS 11.1 (examples of the standard).</li>
+        <li>SPE and technical literature: Oddo-Tomson (scale), Plitt (hydrocyclones), Gomez et al. (GLCC), Beggs and Brill (two-phase flow).</li>
+      </ul>
+      <p class="nota">Every calculation engine is verified against the solved examples of its source before it enters the add-in.</p>
+    </div>
+  </section>
+
+  <section id="how" class="seccion seccion-tenue">
+    <div class="contenedor">
+      <h2>How it works</h2>
+      <ol class="pasos">
+        <li><strong>Installs in Excel.</strong> One add-in file and a step-by-step installation guide.</li>
+        <li><strong>Activated with your key.</strong> Each user receives a personal key.</li>
+        <li><strong>Calculates on a secure server.</strong> The calculation engines run in the IPF cloud; Excel only shows the inputs and results.</li>
+      </ol>
+      <p class="requisitos">Requirements: Microsoft 365 Excel or Excel 2021 or later on Windows, with an internet connection.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="seccion llamado">
+    <div class="contenedor llamado-interior">
+      <div>
+        <h2>See IPF in action</h2>
+        <ul class="opciones">
+          <li>Request an online demonstration.</li>
+          <li>Run a pilot with a real case from your project.</li>
+          <li>Ask for a free 30-day evaluation.</li>
+        </ul>
+      </div>
+      <div class="contacto">
+        <p class="contacto-nombre">MSc. Leonardo J. Montero R.</p>
+        <p><a href="mailto:leonardojmonteror@gmail.com?subject=IPF%20evaluation">leonardojmonteror@gmail.com</a></p>
+        <p><a href="https://wa.me/529931172175">+52 993 117 2175</a> (phone and WhatsApp)</p>
+        <a class="boton" href="mailto:leonardojmonteror@gmail.com?subject=IPF%20evaluation">Write to request the evaluation</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-interior">
+    <p class="aviso">IPF is an engineering support tool: judgment and signature belong to the responsible engineer.</p>
+    <p class="enlaces">
+      <a href="../documentos/IPF_Condiciones_Evaluacion.pdf" hreflang="es">Evaluation terms (in Spanish)</a> ·
+      <a href="../documentos/IPF_Aviso_Privacidad.pdf" hreflang="es">Privacy notice (in Spanish)</a>
+    </p>
+    <p class="marcas">© 2026 IPF. Microsoft and Excel are trademarks of Microsoft Corporation. GPSA, API, ISO, AGA and SPE are trademarks of their respective owners; their mention identifies the source of the method, not affiliation or endorsement.</p>
+  </div>
+</footer>
+
+</body>
+</html>
