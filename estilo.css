@@ -153,3 +153,11 @@ h3 { color: var(--marino); margin: 0 0 8px; font-size: 20px; }
 a.video:hover .video-titulo { text-decoration: underline; text-decoration-color: var(--naranja); }
 @media (max-width: 900px) { .cifras { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .cifras { grid-template-columns: 1fr; } }
+
+/* WEB-2b: captura del panel dentro de Excel */
+.panel-excel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 36px; align-items: center; }
+.captura { margin: 0; }
+.captura img { display: block; width: 100%; height: auto; border: 1px solid #C9D3DF; border-radius: 10px; box-shadow: 0 6px 20px rgba(27, 51, 80, 0.14); }
+.captura figcaption { margin-top: 10px; font-size: 0.9em; color: #5A6B7F; text-align: center; }
+.pilares { display: grid; gap: 26px; }
+@media (max-width: 900px) { .panel-excel { grid-template-columns: 1fr; } .captura { max-width: 440px; margin: 0 auto; } }
